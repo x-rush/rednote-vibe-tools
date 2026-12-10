@@ -24,3 +24,15 @@ playwright
 # Local-only Xiaohongshu note and cover
 /XIAOHONGSHU-NOTE.*
 /XIAOHONGSHU-COVER*.png
+
+# === asset hygiene (2026-12) ===
+# 浏览器/系统缓存、跑批 profile 一律不进仓库（历史上曾误提交 .browser-profile/）
+.browser-profile/
+**/.browser-profile/
+**/Cache_Data/
+**/Code Cache/
+**/GPUCache/
+# 本机截图与录屏（发布素材请放 release-assets/ 并控制在 5MB 内）
+**/localhost_*.*
+**/Screen Shot *.png
+**/CleanShot *.png
